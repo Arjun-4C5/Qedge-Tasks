@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>>
+<h1>javascript</h1>
+<table border="1px" align="center">
+<tr>
+  <td>Date</td>
+  <td>Dollar amount</td>
+  <td>Indian Rupees</td>
+</tr>
+<tr>
+  <td id="d1"></td>
+  <td id="d2"></td>
+  <td id="d3"></td>
+</tr>
+</table>
+
+<script>
+let obj = new Date()
+let date = obj.toLocaleDateString()
+
+let dollar = prompt("Enter Dollar amount")
+let rupees = dollar * 83.20
+
+document.getElementById("d1").innerHTML = date
+document.getElementById("d2").innerHTML = dollar
+document.getElementById("d3").innerHTML = rupees
+</script>
+</body>
+</html>
