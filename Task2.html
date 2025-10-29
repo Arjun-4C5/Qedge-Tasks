@@ -10,7 +10,7 @@
 <table border="1px" align="center">
 <tr>
   <td>Date</td>
-  <td>Dollar amount</td>
+  <td>Dollar Amount</td>
   <td>Indian Rupees</td>
 </tr>
 <tr>
@@ -19,18 +19,15 @@
   <td id="rupees1"></td>
 </tr>
 </table>
-
 <script>
-let obj = new Date()
-let date = obj.toLocaleDateString()
-
-let dollar = prompt("Enter Dollar amount")
-let rupees = dollar * 83.20
-
-document.getElementById("date1").innerHTML = date
-document.getElementById("dollar1").innerHTML = dollar
-document.getElementById("rupees1").innerHTML = rupees
+let obj=new Date()
+let date=obj.toLocaleDateString()
+let dollar=prompt("Enter Dollar Amount")
+let rupees=dollar*83.20
+document.getElementById("date1").innerHTML=date
+document.getElementById("dollar1").innerHTML=dollar
+document.getElementById("rupees1").innerHTML=rupees
 </script>
 </body>
-
 </html>
+
